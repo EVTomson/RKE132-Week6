@@ -25,7 +25,7 @@ print(f"there are {n} cheese items on the list.") """
 shopping_list[apple_index] = "bananas" """
 
 # item in
-""" found = "milk" in shopping_list """
+""" found = "milk" in shopping_list """  
 
 """ for item in shopping_list:
     if item == "soy milk":
